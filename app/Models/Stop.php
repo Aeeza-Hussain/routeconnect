@@ -7,6 +7,9 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
+/**
+ * Represents a transit stop/station that can belong to multiple routes and scheduled trips.
+ */
 class Stop extends Model
 {
     use HasFactory;
@@ -17,6 +20,9 @@ class Stop extends Model
         'status',
     ];
 
+    /**
+     * Routes that include this stop.
+     */
     public function routes(): BelongsToMany
     {
         return $this->belongsToMany(Route::class, 'route_stops')
