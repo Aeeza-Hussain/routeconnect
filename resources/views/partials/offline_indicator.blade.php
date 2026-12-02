@@ -47,7 +47,7 @@
             onlineNotice.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
         } else {
             if (offlineNotice.classList.contains('opacity-100')) {
-                offlineNotice.classList.add('translate-y-24', 'opacity-0', 'pointer-views-none');
+                offlineNotice.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
                 offlineNotice.classList.remove('translate-y-0', 'opacity-100');
                 
                 // Show online toast briefly
