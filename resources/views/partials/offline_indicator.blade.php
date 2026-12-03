@@ -65,6 +65,7 @@
         const offlineNotice = document.getElementById('offlineNotice');
         if (offlineNotice) {
             offlineNotice.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+            offlineNotice.classList.remove('translate-y-0', 'opacity-100');
         }
     }
 
